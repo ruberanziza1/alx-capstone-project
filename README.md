@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Django Recipe API
 
 This is a robust backend API for managing and sharing recipes. It provides a secure platform for users to create, view, and manage their own recipes, while offering powerful search and filtering capabilities for all users. The API is built with Django and Django REST Framework, ensuring a scalable and production-ready solution.
@@ -151,4 +151,4 @@ For any questions or issues, please feel free to reach out or fork and make a PR
 
 =======
 # alx-capstone-project
->>>>>>> 1d96ce19b9aec88c691ffb6294c52dcddb7625ee
+
