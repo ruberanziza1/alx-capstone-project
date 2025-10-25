@@ -11,6 +11,7 @@ export BASE_URL="https://yourappname.up.railway.app/"
 
 -----
 
+
 #### **1. User Registration**
 
 Register a new user account.
